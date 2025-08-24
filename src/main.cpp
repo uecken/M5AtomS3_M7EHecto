@@ -268,10 +268,10 @@ bool configureMaxRangeScan() {
   }
 
   rfidModule.disableReadFilter();
-  rfidModule.setReadPower(100); // Maximum output (27dBm)
+  rfidModule.setReadPower(2700); // Maximum output (27dBm)
 
-    // Region setting
-  // Take care the frequency satisfies you local certification or not.
+  // Region setting
+  // Take care the frequency satisfies your local certification or not.
   rfidModule.setRegion(0x01); //REGION_NORTHAMERICA 0x01
 
   // Verify configuration result
