@@ -1,3 +1,8 @@
+# Project
+
+Check hackster.io page for building RFID Reader.
+https://www.hackster.io/thefullofmoon/m5-uhf-reader-047724
+
 # M5AtomS3 RFID Scanner
 
 An RFID scanner using M5AtomS3 and M7E-Hecto UHF RFID reader. It scans RFID tags only while the button is pressed and outputs the EPC and RSSI values of read tags via serial communication.
